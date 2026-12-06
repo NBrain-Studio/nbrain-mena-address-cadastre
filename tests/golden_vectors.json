@@ -1,0 +1,77 @@
+{
+  "short_addr": [
+    {
+      "in": "RRRD2929",
+      "out": {
+        "valid": true,
+        "normalized": "RRRD2929",
+        "prefix": "RRRD",
+        "building_number": "2929",
+        "region_iso": "SA-01",
+        "region_en": "Riyadh",
+        "region_ar": "الرياض",
+        "expected_postal_first_digit": "1"
+      }
+    },
+    {
+      "in": "JCCB ٤٥٢١",
+      "out": {
+        "valid": true,
+        "normalized": "JCCB4521",
+        "prefix": "JCCB",
+        "building_number": "4521",
+        "region_iso": "SA-02",
+        "region_en": "Makkah (Jeddah)",
+        "region_ar": "مكة المكرمة - جدة",
+        "expected_postal_first_digit": "2"
+      }
+    },
+    {
+      "in": "DMMA8010",
+      "out": {
+        "valid": true,
+        "normalized": "DMMA8010",
+        "prefix": "DMMA",
+        "building_number": "8010",
+        "region_iso": "SA-05",
+        "region_en": "Eastern Province (Dammam)",
+        "region_ar": "المنطقة الشرقية - الدمام",
+        "expected_postal_first_digit": "3"
+      }
+    },
+    {
+      "in": "XXXX1999",
+      "out": {
+        "valid": false,
+        "normalized": "XXXX1999",
+        "error": "Unrecognized SPL region prefix or building < 2000"
+      }
+    }
+  ],
+  "fqs": [
+    {
+      "f": 1,
+      "q": 0,
+      "s": "0",
+      "m2": "4200.8333"
+    },
+    {
+      "f": 3,
+      "q": 12,
+      "s": "6",
+      "m2": "14746.6753"
+    },
+    {
+      "f": 0,
+      "q": 1,
+      "s": "0",
+      "m2": "175.0347"
+    },
+    {
+      "f": 12,
+      "q": 23,
+      "s": "23.50",
+      "m2": "54607.1868"
+    }
+  ]
+}

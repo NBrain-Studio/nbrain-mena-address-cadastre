@@ -1,0 +1,9 @@
+{
+  "name": "@nbrain-studio/mena-address-cadastre",
+  "version": "1.0.0",
+  "main": "js/nbrain-address-cadastre.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/test_js_parity.js"
+  }
+}

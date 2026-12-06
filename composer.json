@@ -1,0 +1,14 @@
+{
+  "name": "nbrain/mena-address-cadastre",
+  "description": "Saudi SPL National Short Address & Exact Egyptian Feddan-Qirat-Sahm Rational Cadastral SDK",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "NBrain\\MenaAddressCadastre\\": "php/src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}

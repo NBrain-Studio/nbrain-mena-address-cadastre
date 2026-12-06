@@ -1,0 +1,25 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-mena-address-cadastre",
+  "description": "Saudi SPL Short Address, UAE Makani, Egypt rational Feddan/Qirat/Sahm & WGS84/UTM Geodesy SDK",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-mena-address-cadastre",
+  "url": "https://nbrain-studio.github.io/nbrain-mena-address-cadastre/",
+  "datePublished": "2026-12-06",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "url": "https://nadeembadr.com",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ]
+}
